@@ -41,6 +41,9 @@
             AssignmentsToolStripMenuItem = new ToolStripMenuItem();
             PerformancesToolStripMenuItem = new ToolStripMenuItem();
             отчетыToolStripMenuItem = new ToolStripMenuItem();
+            DirectoryReportToolStripMenuItem = new ToolStripMenuItem();
+            DisciplineReportToolStripMenuItem = new ToolStripMenuItem();
+            ChartReportToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -64,28 +67,28 @@
             // DeanOfficesToolStripMenuItem
             // 
             DeanOfficesToolStripMenuItem.Name = "DeanOfficesToolStripMenuItem";
-            DeanOfficesToolStripMenuItem.Size = new Size(241, 34);
+            DeanOfficesToolStripMenuItem.Size = new Size(270, 34);
             DeanOfficesToolStripMenuItem.Text = "Деканаты";
             DeanOfficesToolStripMenuItem.Click += DeanOfficesToolStripMenuItem_Click;
             // 
             // DepartmentsToolStripMenuItem
             // 
             DepartmentsToolStripMenuItem.Name = "DepartmentsToolStripMenuItem";
-            DepartmentsToolStripMenuItem.Size = new Size(241, 34);
+            DepartmentsToolStripMenuItem.Size = new Size(270, 34);
             DepartmentsToolStripMenuItem.Text = "Кафедры";
             DepartmentsToolStripMenuItem.Click += DepartmentsToolStripMenuItem_Click;
             // 
             // DisciplinesToolStripMenuItem
             // 
             DisciplinesToolStripMenuItem.Name = "DisciplinesToolStripMenuItem";
-            DisciplinesToolStripMenuItem.Size = new Size(241, 34);
+            DisciplinesToolStripMenuItem.Size = new Size(270, 34);
             DisciplinesToolStripMenuItem.Text = "Дисциплины";
             DisciplinesToolStripMenuItem.Click += DisciplinesToolStripMenuItem_Click;
             // 
             // TeachersToolStripMenuItem
             // 
             TeachersToolStripMenuItem.Name = "TeachersToolStripMenuItem";
-            TeachersToolStripMenuItem.Size = new Size(241, 34);
+            TeachersToolStripMenuItem.Size = new Size(270, 34);
             TeachersToolStripMenuItem.Text = "Преподаватели";
             TeachersToolStripMenuItem.Click += TeachersToolStripMenuItem_Click;
             // 
@@ -133,9 +136,31 @@
             // 
             // отчетыToolStripMenuItem
             // 
+            отчетыToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { DirectoryReportToolStripMenuItem, DisciplineReportToolStripMenuItem, ChartReportToolStripMenuItem });
             отчетыToolStripMenuItem.Name = "отчетыToolStripMenuItem";
             отчетыToolStripMenuItem.Size = new Size(88, 29);
             отчетыToolStripMenuItem.Text = "Отчеты";
+            // 
+            // DirectoryReportToolStripMenuItem
+            // 
+            DirectoryReportToolStripMenuItem.Name = "DirectoryReportToolStripMenuItem";
+            DirectoryReportToolStripMenuItem.Size = new Size(388, 34);
+            DirectoryReportToolStripMenuItem.Text = "Документ со справочниками";
+            DirectoryReportToolStripMenuItem.Click += DirectoryReportToolStripMenuItem_Click;
+            // 
+            // DisciplineReportToolStripMenuItem
+            // 
+            DisciplineReportToolStripMenuItem.Name = "DisciplineReportToolStripMenuItem";
+            DisciplineReportToolStripMenuItem.Size = new Size(388, 34);
+            DisciplineReportToolStripMenuItem.Text = "Отчет по успеваемости";
+            DisciplineReportToolStripMenuItem.Click += DisciplineReportToolStripMenuItem_Click;
+            // 
+            // ChartReportToolStripMenuItem
+            // 
+            ChartReportToolStripMenuItem.Name = "ChartReportToolStripMenuItem";
+            ChartReportToolStripMenuItem.Size = new Size(388, 34);
+            ChartReportToolStripMenuItem.Text = "Отчет по распределению оценок";
+            ChartReportToolStripMenuItem.Click += ChartReportToolStripMenuItem_Click;
             // 
             // FormDeanery
             // 
@@ -170,5 +195,8 @@
         private ToolStripMenuItem StudentsToolStripMenuItem;
         private ToolStripMenuItem AssignmentsToolStripMenuItem;
         private ToolStripMenuItem PerformancesToolStripMenuItem;
+        private ToolStripMenuItem DirectoryReportToolStripMenuItem;
+        private ToolStripMenuItem DisciplineReportToolStripMenuItem;
+        private ToolStripMenuItem ChartReportToolStripMenuItem;
     }
 }

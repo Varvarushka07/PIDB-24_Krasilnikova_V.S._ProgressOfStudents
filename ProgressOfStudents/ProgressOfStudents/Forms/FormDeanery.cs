@@ -1,7 +1,8 @@
+using ProgressOfStudents.Forms;
+using ProgressOfStudents.Repositories;
 using System;
 using System.Windows.Forms;
 using Unity;
-using ProgressOfStudents.Repositories;
 
 namespace ProgressOfStudents
 {
@@ -122,5 +123,15 @@ namespace ProgressOfStudents
                 MessageBox.Show(ex.Message, "Ошибка при загрузке", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void DirectoryReportToolStripMenuItem_Click(object sender, EventArgs e) =>
+    _container.Resolve<FormDirectoryReport>().ShowDialog();
+
+        private void DisciplineReportToolStripMenuItem_Click(object sender, EventArgs e) =>
+            _container.Resolve<FormDisciplineReport>().ShowDialog();
+
+        private void ChartReportToolStripMenuItem_Click(object sender, EventArgs e) =>
+            _container.Resolve<FormChartReport>().ShowDialog();
+
     }
 }

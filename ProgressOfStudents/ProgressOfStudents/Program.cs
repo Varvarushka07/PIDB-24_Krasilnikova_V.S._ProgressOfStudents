@@ -1,18 +1,19 @@
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Logging;
+using ProgressOfStudents.Data;
+using ProgressOfStudents.Forms;
+using ProgressOfStudents.Reports;
+using ProgressOfStudents.Repositories;
+using ProgressOfStudents.Repositories.Implementations;
+using Serilog;
+using Serilog.Extensions.Logging;
+using Serilog.Settings.Configuration;
 using System;
 using System.IO;
 using System.Windows.Forms;
 using Unity;
 using Unity.Lifetime;
 using Unity.Microsoft.Logging;
-using Microsoft.Extensions.Logging;
-using Microsoft.Extensions.Configuration;
-using Serilog;
-using Serilog.Extensions.Logging;
-using Serilog.Settings.Configuration;
-using ProgressOfStudents.Data;
-using ProgressOfStudents.Repositories;
-using ProgressOfStudents.Repositories.Implementations;
-using ProgressOfStudents.Forms;
 
 namespace ProgressOfStudents
 {
@@ -59,7 +60,12 @@ namespace ProgressOfStudents
             container.RegisterType<IStudentRepository, StudentRepository>(new TransientLifetimeManager());
             container.RegisterType<IDisciplineAssignmentRepository, DisciplineAssignmentRepository>(new TransientLifetimeManager());
             container.RegisterType<IAcademicPerformanceRepository, AcademicPerformanceRepository>(new TransientLifetimeManager());
-
+            container.RegisterType<DocReport>();
+            container.RegisterType<TableReport>();
+            container.RegisterType<ChartReport>();
+            container.RegisterType<FormDirectoryReport>();
+            container.RegisterType<FormDisciplineReport>();
+            container.RegisterType<FormChartReport>();
             return container;
         }
     }
